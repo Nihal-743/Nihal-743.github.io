@@ -329,6 +329,20 @@ form.addEventListener("submit", function (e) {
     return;
   }
 
+  // static copy (GitHub Pages) has no server: hand the message to WhatsApp
+  // right away, inside the click, so the browser doesn't block the new tab
+  if (!form.getAttribute("action")) {
+    let company = form.company ? form.company.value.trim() : "";
+    let text = "Hi Nihal, I'm " + name + (company ? " from " + company : "") +
+      ".\nContact: " + contact + "\n\n" + message;
+    window.open("https://wa.me/" + form.dataset.wa + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+    form.classList.add("sent");
+    form.innerHTML = '<div class="sent-box"><span class="sent-tick">✓</span><h3>Almost done</h3>' +
+      '<p>WhatsApp opened in a new tab with your message. Press send there, or email me at ' +
+      'nihalpanchal8002@gmail.com.</p></div>';
+    return;
+  }
+
   sendBtn.disabled = true;
   sendBtn.textContent = "Sending...";
 
