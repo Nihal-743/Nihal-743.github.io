@@ -999,19 +999,12 @@ button {
   border-color: rgba(200, 240, 49, .3);
 }
 
-/* "basic" label */
+/* "(Basic)" / "(Intermediate)" level label */
 .lvl {
-  padding: 1px 6px;
-  background: var(--card2);
-  border: 1px solid var(--border2);
-  border-radius: 4px;
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 11px;
   font-style: normal;
   font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: .5px;
-  text-transform: uppercase;
   color: var(--grey);
 }
 .sec-sub .lvl { vertical-align: 1px; }
