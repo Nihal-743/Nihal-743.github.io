@@ -798,6 +798,31 @@ button {
   letter-spacing: -0.3px;
 }
 
+/* one-line description + stack under each card */
+.p-desc {
+  margin-top: 8px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--grey);
+}
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 0 44px 0 0; /* room for the arrow */
+  list-style: none;
+}
+.stack li {
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--grey);
+}
+
 .go {
   position: absolute;
   right: 18px;
