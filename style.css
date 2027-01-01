@@ -293,7 +293,7 @@ button {
 .hero-grid {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr 360px;
+  grid-template-columns: minmax(0, 1fr) 360px;
   gap: 64px;
   align-items: center;
 }
@@ -346,7 +346,7 @@ button {
   line-height: 1.14;
   letter-spacing: -1.4px;
 }
-.hero h1 .l1 { white-space: nowrap; }
+.hero h1 .l1 { text-wrap: balance; }
 
 .typed {
   color: var(--lime);
@@ -1358,7 +1358,7 @@ button {
 
 /* big laptops */
 @media (max-width: 1280px) {
-  .hero h1 .l1 { white-space: normal; }
+
   .hero h1 { font-size: 48px; }
 }
 
@@ -1368,7 +1368,7 @@ button {
   .nav { gap: 22px; }
 
   .hero-grid {
-    grid-template-columns: 1fr 320px;
+    grid-template-columns: minmax(0, 1fr) 320px;
     gap: 48px;
   }
   .hero h1 { font-size: 44px; }
